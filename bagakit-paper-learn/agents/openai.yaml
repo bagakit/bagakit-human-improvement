@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bagakit Paper Learn"
+  short_description: "Run a three-round paper learning workflow in an explicit study workspace."
+  default_prompt: "Use bagakit-paper-learn workflow to create or update the target paper workspace, keep session.md current, and drive the learner toward graduation-test readiness."
